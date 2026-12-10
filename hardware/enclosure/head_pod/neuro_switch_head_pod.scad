@@ -23,7 +23,7 @@ gap    = 0.25;
 strap_w = 22;      // elastic width
 strap_slot_h = 3.5;
 strap_loop_t = 3.0; // loop thickness outside the box
-strap_z = 17;       // height of slot center (v3: lowered so band sits below lid)
+strap_z = 22;       // height of slot center
 
 /* [Ports] — all cutters intentionally oversize so they pierce fully */
 usb_w = 10.0;
@@ -67,15 +67,15 @@ module shell_inner() {
 module strap_loops_solid() {
   for (side = [-1, 1]) {
     translate([side * (length/2 + strap_loop_t/2 - 0.01), 0, strap_z])
-      cube([strap_loop_t + 0.02, strap_slot_h + 6, strap_w + 6], center = true);
+      cube([strap_loop_t + 0.02, strap_w + 6, strap_slot_h + 6], center = true);
   }
 }
 
 module strap_loops_cut() {
   for (side = [-1, 1]) {
-    // slot through the loop + into the box wall so strap can pass
+    // slot through the loop + into the box wall so horizontal strap can pass
     translate([side * (length/2 + strap_loop_t/2), 0, strap_z])
-      cube([strap_loop_t + wall + 4, strap_slot_h, strap_w], center = true);
+      cube([strap_loop_t + wall + 4, strap_w, strap_slot_h], center = true);
   }
 }
 
