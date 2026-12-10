@@ -6,7 +6,15 @@ An Arduino Nano reads the AD8232 signal through an ADS1115 at approximately 250 
 
 ## Capstone demo
 
-[Watch the NeuroSwitch demo (MP4)](CapDemo.mp4)
+![Animated preview of the NeuroSwitch prototype](NeuroSwitch-Demo.gif)
+
+[Watch the full demo (MP4)](CapDemo.mp4)
+
+## Capstone poster
+
+[![NeuroSwitch capstone poster](NeuroSwitch-Poster.png)](NeuroSwitch-Poster-22x28-with-Shadow.pdf)
+
+[Open the full-size poster (PDF)](NeuroSwitch-Poster-22x28-with-Shadow.pdf)
 
 ## Source code
 
