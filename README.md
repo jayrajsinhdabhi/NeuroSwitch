@@ -6,6 +6,8 @@ An Arduino Nano reads the AD8232 signal through an ADS1115 at approximately 250 
 
 ## Capstone demo
 
+Eight-second animated preview.
+
 ![Animated preview of the NeuroSwitch prototype](NeuroSwitch-Demo.gif)
 
 [Watch the full demo (MP4)](CapDemo.mp4)
@@ -20,13 +22,13 @@ An Arduino Nano reads the AD8232 signal through an ADS1115 at approximately 250 
 
 | File | What it does |
 | --- | --- |
-| [NeuroNavCapture.ino](NeuroNavCapture/NeuroNavCapture.ino) | Arduino sketch for sampling, blink detection, and LED feedback |
+| [NeuroSwitchCapture.ino](NeuroSwitchCapture/NeuroSwitchCapture.ino) | Arduino sketch for sampling, blink detection, and LED feedback |
 | [blink_frequency_capture.py](blink_frequency_capture.py) | Plots the live voltage and frequency spectrum, and saves samples to CSV |
 | [log_blinks.py](log_blinks.py) | Windows logger for Arduino blink events, timing, LED state, and raw voltage |
 
 ## Run the prototype
 
-1. Open `NeuroNavCapture/NeuroNavCapture.ino` in Arduino IDE. Install the **Adafruit ADS1X15** library, select **Arduino Nano** and its serial port, then upload the sketch.
+1. Open `NeuroSwitchCapture/NeuroSwitchCapture.ino` in Arduino IDE. Install the **Adafruit ADS1X15** library, select **Arduino Nano** and its serial port, then upload the sketch.
 2. In the repository folder, install the Python dependencies and list the available serial ports.
 
    ```powershell

@@ -1,4 +1,4 @@
-"""Record blink events reported by NeuroNavCapture on a Windows PC."""
+"""Record blink events reported by NeuroSwitchCapture on a Windows PC."""
 
 import argparse
 import csv

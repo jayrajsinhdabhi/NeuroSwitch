@@ -1,4 +1,4 @@
-"""Plot and record NeuroNav samples. Use --demo to run without hardware."""
+"""Plot and record NeuroSwitch samples. Use --demo to run without hardware."""
 
 import argparse
 import csv
@@ -71,7 +71,7 @@ def capture(args):
     path = folder / f"blink_frequency_{source}_{stamp}.csv"
 
     figure, (wave, fft) = plt.subplots(2, 1, figsize=(10, 7), layout="constrained")
-    figure.canvas.manager.set_window_title("NeuroNav Blink and Frequency Capture")
+    figure.canvas.manager.set_window_title("NeuroSwitch Blink and Frequency Capture")
     wave.set(xlabel="Time (s)", ylabel="A0 (V)", xlim=(0, SECONDS_SHOWN))
     fft.set(xlabel="Frequency (Hz)", ylabel="Amplitude (V)", xlim=(0, 40))
     trace, = wave.plot([], [], color="tab:blue")

@@ -92,7 +92,7 @@ void setup() {
   adc.setGain(GAIN_ONE);  // 125 microvolts per count.
   adc.setDataRate(RATE_ADS1115_250SPS);
   adc.startADCReading(ADS1X15_REG_CONFIG_MUX_SINGLE_0, true);
-  Serial.println(F("#READY,NeuroNav LED logger,900 ms"));
+  Serial.println(F("#READY,NeuroSwitch LED logger,900 ms"));
   nextSampleUs = micros() + samplePeriodUs;
 }
 
