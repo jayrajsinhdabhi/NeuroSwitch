@@ -5,7 +5,7 @@ Reads:
   - Raw samples:   timestamp_us,raw_adc  (125 uV/count)
   - Blink events:  #BLINK,timestamp_us,delta_us,GREEN|RED
 
-Falls back to a realistic simulated EOG/alpha waveform when no Arduino is connected
+Falls back to a realistic simulated EEG/alpha waveform when no Arduino is connected
 or when simulate=True is passed.
 """
 

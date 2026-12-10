@@ -2,7 +2,7 @@
 NeuroSwitch — Unified BCI Waveform + Gaze Control Interface.
 
 Combines:
-  - Live ADS1115 EEG/EOG waveform & hardware blink events from NeuroSwitchCapture.ino
+  - Live ADS1115 EEG waveform & hardware blink events from NeuroSwitchCapture.ino
     (no firmware changes required; auto-detects COM port or simulates if unplugged)
   - 1080p MediaPipe VIDEO mode + 3D Head / Hybrid / Pure Eye gaze control
   - 4-box (2x2) and 6-box (3x2) NeuroSwitch action tiles ([g] toggle)
@@ -230,7 +230,7 @@ def draw_waveform_panel(canvas, wave_rect, samples, marks, sig_status, single_n,
     total_w = (x2 - x1) - 2 * pad - 2 * gap
     pw = total_w // 3
     boxes = [
-        (x1 + pad, py1, x1 + pad + pw, py2, "EEG / EOG (1 Hz HP)"),
+        (x1 + pad, py1, x1 + pad + pw, py2, "EEG Signal (1 Hz HP)"),
         (x1 + pad + pw + gap, py1, x1 + pad + 2 * pw + gap, py2, "Alpha Band (8-13 Hz) + Envelope"),
         (x1 + pad + 2 * (pw + gap), py1, x2 - pad, py2, "Spectrum 1-40 Hz (Mint = Alpha)"),
     ]
