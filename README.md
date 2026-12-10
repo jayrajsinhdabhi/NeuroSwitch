@@ -12,6 +12,24 @@ Eight-second animated preview.
 
 [Watch the full demo (MP4)](CapDemo.mp4)
 
+## Custom 4-Layer PCB (ADS1299 + ESP32)
+
+### Circuit Schematic
+![Circuit Schematic](hardware/pcb/images/pcb_schematic.png)
+
+### Realistic Top View
+![Realistic Top View](hardware/pcb/images/pcb_realistic_top.png)
+
+### 4-Layer Copper Stackup
+
+| Layer 1 — Top Layer | Layer 2 — GND Plane |
+|---|---|
+| ![Top Layer](hardware/pcb/images/pcb_layer1_top.png) | ![GND Layer](hardware/pcb/images/pcb_layer2_gnd.png) |
+
+| Layer 3 — Power Plane | Layer 4 — Bottom Layer |
+|---|---|
+| ![Power Layer](hardware/pcb/images/pcb_layer3_power.png) | ![Bottom Layer](hardware/pcb/images/pcb_layer4_bottom.png) |
+
 ## Capstone poster
 
 [![NeuroSwitch capstone poster](NeuroSwitch-Poster.png)](NeuroSwitch-Poster-22x28-with-Shadow.pdf)
@@ -69,21 +87,3 @@ python .\neuroswitch\neuroswitch_app.py --simulate
 ## Hardware & enclosure
 
 See [hardware/README.md](hardware/README.md) for the [PCB evaluation package](hardware/pcb/README.md), the 3D-printable head pod enclosure (`.scad` and `.stl`), and the 3-electrode [ADS1299 + ESP32-S3 wiring pin map](hardware/wiring/README.md).
-
-### Custom 4-Layer PCB (ADS1299 + ESP32)
-
-#### Circuit Schematic
-![Circuit Schematic](hardware/pcb/images/pcb_schematic.png)
-
-#### Realistic Top View
-![Realistic Top View](hardware/pcb/images/pcb_realistic_top.png)
-
-#### 4-Layer Copper Stackup
-
-| Layer 1 — Top Layer | Layer 2 — GND Plane |
-|---|---|
-| ![Top Layer](hardware/pcb/images/pcb_layer1_top.png) | ![GND Layer](hardware/pcb/images/pcb_layer2_gnd.png) |
-
-| Layer 3 — Power Plane | Layer 4 — Bottom Layer |
-|---|---|
-| ![Power Layer](hardware/pcb/images/pcb_layer3_power.png) | ![Bottom Layer](hardware/pcb/images/pcb_layer4_bottom.png) |
