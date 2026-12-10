@@ -17,8 +17,8 @@ This folder contains the hardware design and bench bring-up artifacts for NeuroS
 
 ---
 
-### Development-Kit Bring-Up Notes
+### Custom PCB Exploration & Development-Kit Bring-Up
 
-Before committing to a custom PCB, we wired and tested a **TI ADS1299EEGFE-PDK + ESP32-S3** bench setup (`wiring/README.md`) to validate the 3-electrode signal chain on development hardware. When the dev-kit bring-up did not stabilize reliably enough for a live demonstration, we pivoted to the working **Arduino Nano + ADS1115 (`NeuroSwitchCapture.ino`)** pipeline paired with the unified `neuroswitch/` gaze and EEG interface.
+Our initial hardware goal was a compact, single-board **ADS1299 + ESP32-S3** EEG acquisition PCB to fit inside the wearable head pod. Before committing to fabrication, we wired and tested a **TI ADS1299EEGFE-PDK + ESP32-S3** development-kit bench setup (`wiring/README.md`) to validate the 3-electrode signal chain and SPI readout. When the dev-kit bring-up did not stabilize reliably enough for a live demonstration, we held off on custom PCB fabrication and delivered the working system on **Arduino Nano + ADS1115 (`NeuroSwitchCapture.ino`)** paired with the unified `neuroswitch/` gaze and EEG interface.
 
-*Reference note: During hardware exploration we also evaluated the open-source ADS1299 + ESP32 EEG module reference design by Xavier Asghar (University of Bath).*
+*Reference note: During PCB exploration we also evaluated the open-source ADS1299 + ESP32 EEG module reference design by Xavier Asghar (University of Bath).*
