@@ -34,7 +34,7 @@ Eight-second animated preview.
 2. In the repository folder, install the Python dependencies and list the available serial ports.
 
    ```powershell
-   python -m pip install pyserial numpy matplotlib
+   python -m pip install -r requirements.txt
    python -m serial.tools.list_ports
    ```
 
@@ -54,13 +54,7 @@ Python writes CSV output to the `logs/` folder. The live plot's blink markers us
 
 ## Run the unified NeuroSwitch interface
 
-Install the vision dependencies (in addition to `pyserial` and `numpy`):
-
-```powershell
-python -m pip install opencv-python mediapipe
-```
-
-Run with the Arduino Nano connected (auto-detects COM port, or pass `--port COM6`):
+After installing `requirements.txt`, run with the Arduino Nano connected (auto-detects COM port, or pass `--port COM6`):
 
 ```powershell
 python .\neuroswitch\neuroswitch_app.py
