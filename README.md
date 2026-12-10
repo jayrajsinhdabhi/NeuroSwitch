@@ -26,7 +26,7 @@ Eight-second animated preview.
 | [neuroswitch/neuroswitch_app.py](neuroswitch/neuroswitch_app.py) | Unified EEG waveform + 4/6-box gaze control interface (1080p, 3D head/eye tracking, 5s dwell & double-blink click) |
 | [blink_frequency_capture.py](blink_frequency_capture.py) | Plots the live voltage and frequency spectrum, and saves samples to CSV |
 | [log_blinks.py](log_blinks.py) | Windows logger for Arduino blink events, timing, LED state, and raw voltage |
-| [hardware/](hardware/README.md) | 3D head pod enclosure CAD, ADS1299 + ESP32-S3 dev-kit wiring pin map, and bring-up notes |
+| [hardware/](hardware/README.md) | 3D head pod enclosure CAD, ADS1299 + ESP32-S3 dev-kit wiring pin map, and PCB evaluation package |
 
 ## Run the prototype
 
@@ -68,4 +68,4 @@ python .\neuroswitch\neuroswitch_app.py --simulate
 
 ## Hardware & enclosure
 
-See [hardware/README.md](hardware/README.md) for the 3D-printable head pod enclosure (`.scad` and `.stl`), the 3-electrode [ADS1299 + ESP32-S3 wiring pin map](hardware/wiring/README.md), and development-kit bring-up notes.
+See [hardware/README.md](hardware/README.md) for the [PCB evaluation package](hardware/pcb/README.md), the 3D-printable head pod enclosure (`.scad` and `.stl`), and the 3-electrode [ADS1299 + ESP32-S3 wiring pin map](hardware/wiring/README.md).
