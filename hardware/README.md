@@ -4,6 +4,7 @@ This folder contains the hardware design and bench bring-up artifacts for NeuroS
 
 ## Contents
 
+- **`pcb/`** - Custom EEG PCB evaluation package ([Gerbers, drill files, schematic, and BOM](pcb/README.md)).
 - **`enclosure/`** - 3D-printable OpenSCAD & STL models for the wearable electronics pod:
   - `head_pod/` - Custom electronics enclosure (`bottom` with horizontal side-strap slots + `lid`, `.scad` and `.stl`)
   - `headband/` - Parametric wrap-around headband (`.scad` and `.stl`)
@@ -19,6 +20,4 @@ This folder contains the hardware design and bench bring-up artifacts for NeuroS
 
 ### Custom PCB Exploration & Development-Kit Bring-Up
 
-Our initial hardware goal was a compact, single-board **ADS1299 + ESP32-S3** EEG acquisition PCB to fit inside the wearable head pod. Before committing to fabrication, we wired and tested a **TI ADS1299EEGFE-PDK + ESP32-S3** development-kit bench setup (`wiring/README.md`) to validate the 3-electrode signal chain and SPI readout. When the dev-kit bring-up did not stabilize reliably enough for a live demonstration, we held off on custom PCB fabrication and delivered the working system on **Arduino Nano + ADS1115 (`NeuroSwitchCapture.ino`)** paired with the unified `neuroswitch/` gaze and EEG interface.
-
-*Reference note: During PCB exploration we also evaluated the open-source ADS1299 + ESP32 EEG module reference design by Xavier Asghar (University of Bath).*
+Our initial hardware goal was a compact, single-board **ADS1299 + ESP32-S3** EEG acquisition PCB to fit inside the wearable head pod (see [`pcb/README.md`](pcb/README.md)). Before committing to fabrication, we wired and tested a **TI ADS1299EEGFE-PDK + ESP32-S3** development-kit bench setup (`wiring/README.md`) to validate the 3-electrode signal chain and SPI readout. When the dev-kit bring-up did not stabilize reliably enough for a live demonstration, we held off on custom PCB fabrication and delivered the working system on **Arduino Nano + ADS1115 (`NeuroSwitchCapture.ino`)** paired with the unified `neuroswitch/` gaze and EEG interface.
