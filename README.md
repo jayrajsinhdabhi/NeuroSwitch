@@ -23,8 +23,10 @@ Eight-second animated preview.
 | File | What it does |
 | --- | --- |
 | [NeuroSwitchCapture.ino](NeuroSwitchCapture/NeuroSwitchCapture.ino) | Arduino sketch for sampling, blink detection, and LED feedback |
+| [neuroswitch/neuroswitch_app.py](neuroswitch/neuroswitch_app.py) | Unified EEG waveform + 4/6-box gaze control interface (1080p, 3D head/eye tracking, 5s dwell & double-blink click) |
 | [blink_frequency_capture.py](blink_frequency_capture.py) | Plots the live voltage and frequency spectrum, and saves samples to CSV |
 | [log_blinks.py](log_blinks.py) | Windows logger for Arduino blink events, timing, LED state, and raw voltage |
+| [hardware/](hardware/README.md) | 3D head pod enclosure CAD, ADS1299 + ESP32-S3 dev-kit wiring pin map, and PCB evaluation package |
 
 ## Run the prototype
 
@@ -32,7 +34,7 @@ Eight-second animated preview.
 2. In the repository folder, install the Python dependencies and list the available serial ports.
 
    ```powershell
-   python -m pip install pyserial numpy matplotlib
+   python -m pip install -r requirements.txt
    python -m serial.tools.list_ports
    ```
 
@@ -49,3 +51,21 @@ Eight-second animated preview.
    ```
 
 Python writes CSV output to the `logs/` folder. The live plot's blink markers use a separate Python detector. Use the event logger to check which blinks the Arduino acted on.
+
+## Run the unified NeuroSwitch interface
+
+After installing `requirements.txt`, run with the Arduino Nano connected (auto-detects COM port, or pass `--port COM6`):
+
+```powershell
+python .\neuroswitch\neuroswitch_app.py
+```
+
+Run without hardware connected (simulated 250 Hz EEG stream):
+
+```powershell
+python .\neuroswitch\neuroswitch_app.py --simulate
+```
+
+## Hardware & enclosure
+
+See [hardware/README.md](hardware/README.md) for the [PCB evaluation package](hardware/pcb/README.md), the 3D-printable head pod enclosure (`.scad` and `.stl`), and the 3-electrode [ADS1299 + ESP32-S3 wiring pin map](hardware/wiring/README.md).

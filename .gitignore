@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local logs, calibration, and downloaded models
+logs/
+neuroswitch/eye_calibration.json
+neuroswitch/neuroswitch_session_log.txt
+neuroswitch/face_landmarker.task
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.cursor/
