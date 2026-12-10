@@ -16,9 +16,9 @@ This folder contains the custom hardware design artifacts created for NeuroSwitc
 
 ## Enclosure Previews
 
-| Top View | Worn Orientation |
+| Head Pod — Bottom Enclosure | Head Pod — Lid |
 |---|---|
-| ![Headband Top](enclosure/headband_top_preview.png) | ![Headband Wear](enclosure/headband_wear_preview.png) |
+| ![Head Pod Bottom](enclosure/head_pod_bottom_preview.png) | ![Head Pod Lid](enclosure/head_pod_lid_preview.png) |
 
 ---
 
