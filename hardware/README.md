@@ -1,18 +1,13 @@
-# NeuroSwitch Hardware - Rev 1 Custom PCB, Enclosure CAD & Wiring
+# NeuroSwitch Hardware - Enclosure CAD & Development-Kit Wiring
 
-This folder contains the custom hardware design artifacts created for NeuroSwitch.
+This folder contains the hardware design and bench bring-up artifacts for NeuroSwitch.
 
 ## Contents
 
-- **`pcb/`** - Planned custom EEG acquisition board (`NeuroSwitch_EEG_Rev1`):
-  - `gerbers/` - Manufacturing Gerber layers (`NeuroSwitch_EEG_Rev1.*`)
-  - `drill/` - NC Drill files (`NeuroSwitch_EEG_Rev1.*`)
-  - `NeuroSwitch_EEG_Rev1_Schematic_Layout.pdf` - Schematic and PCB layout
-  - `NeuroSwitch_EEG_Rev1_BOM.xlsx` - Bill of materials
-- **`enclosure/`** - 3D-printable OpenSCAD & STL models for the wearable headset:
-  - `head_pod/` - Electronics pod (`bottom` + `lid` `.scad` and `.stl`)
-  - `headband/` - Parametric wrap-around headband (`print` and `wear` `.stl` + previews)
-- **`wiring/`** - Full pin map and Mermaid wiring diagram for the `TI ADS1299EEGFE-PDK + ESP32-S3` development-board bench setup.
+- **`enclosure/`** - 3D-printable OpenSCAD & STL models for the wearable electronics pod:
+  - `head_pod/` - Custom electronics enclosure (`bottom` with horizontal side-strap slots + `lid`, `.scad` and `.stl`)
+  - `headband/` - Parametric wrap-around headband (`.scad` and `.stl`)
+- **`wiring/`** - Full 3-electrode pin map and Mermaid wiring diagram for our `TI ADS1299EEGFE-PDK + ESP32-S3` development-kit bench setup.
 
 ## Enclosure Previews
 
@@ -22,6 +17,8 @@ This folder contains the custom hardware design artifacts created for NeuroSwitc
 
 ---
 
-### Bring-Up Notes (Why Rev 1 Was Not Fabricated)
+### Development-Kit Bring-Up Notes
 
-We designed the custom `NeuroSwitch_EEG_Rev1` PCB and wired the `ADS1299EEGFE-PDK + ESP32-S3` development-board bench setup (`wiring/README.md`) to validate the full signal chain before ordering boards. During bring-up we were not able to stabilize the development-board demo reliably enough to sign off on fabrication, so we held off on printing the custom PCB and delivered the working system using `NeuroSwitchCapture.ino` (ADS1115 @ 250 SPS) paired with the unified `neuroswitch/` gaze and EEG interface.
+Before committing to a custom PCB, we wired and tested a **TI ADS1299EEGFE-PDK + ESP32-S3** bench setup (`wiring/README.md`) to validate the 3-electrode signal chain on development hardware. When the dev-kit bring-up did not stabilize reliably enough for a live demonstration, we pivoted to the working **Arduino Nano + ADS1115 (`NeuroSwitchCapture.ino`)** pipeline paired with the unified `neuroswitch/` gaze and EEG interface.
+
+*Reference note: During hardware exploration we also evaluated the open-source ADS1299 + ESP32 EEG module reference design by Xavier Asghar (University of Bath).*
