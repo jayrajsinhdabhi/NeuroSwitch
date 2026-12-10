@@ -23,8 +23,10 @@ Eight-second animated preview.
 | File | What it does |
 | --- | --- |
 | [NeuroSwitchCapture.ino](NeuroSwitchCapture/NeuroSwitchCapture.ino) | Arduino sketch for sampling, blink detection, and LED feedback |
+| [neuroswitch/neuroswitch_app.py](neuroswitch/neuroswitch_app.py) | Unified EEG waveform + 4/6-box gaze control interface (1080p, 3D head/eye tracking, 5s dwell & double-blink click) |
 | [blink_frequency_capture.py](blink_frequency_capture.py) | Plots the live voltage and frequency spectrum, and saves samples to CSV |
 | [log_blinks.py](log_blinks.py) | Windows logger for Arduino blink events, timing, LED state, and raw voltage |
+| [hardware/](hardware/README.md) | Planned Rev 1 custom EEG PCB (Gerbers, drill, schematic, BOM), 3D head pod enclosure CAD, and ADS1299 + ESP32-S3 wiring pin map |
 
 ## Run the prototype
 
@@ -49,3 +51,29 @@ Eight-second animated preview.
    ```
 
 Python writes CSV output to the `logs/` folder. The live plot's blink markers use a separate Python detector. Use the event logger to check which blinks the Arduino acted on.
+
+## Run the unified NeuroSwitch interface
+
+Install the vision dependencies (in addition to `pyserial` and `numpy`):
+
+```powershell
+python -m pip install opencv-python mediapipe
+```
+
+Run with the Arduino Nano connected (auto-detects COM port, or pass `--port COM6`):
+
+```powershell
+python .\neuroswitch\neuroswitch_app.py
+```
+
+Run without hardware connected (simulated 250 Hz EEG stream):
+
+```powershell
+python .\neuroswitch\neuroswitch_app.py --simulate
+```
+
+Controls inside the interface: `g` toggles 4-box / 6-box layout, `h` cycles `3D HEAD` / `HYBRID` / `PURE EYE`, `t` toggles 5.0s / 1.5s dwell click, `r` re-centers, `k` runs 9-point calibration, and `Space` runs the guided accuracy test.
+
+## Hardware & enclosure
+
+See [hardware/README.md](hardware/README.md) for the Rev 1 custom PCB package (`NeuroSwitch_EEG_Rev1`), 3D-printable head pod enclosure (`.scad` and `.stl`), and the 3-electrode [ADS1299 + ESP32-S3 wiring pin map](hardware/wiring/README.md).
