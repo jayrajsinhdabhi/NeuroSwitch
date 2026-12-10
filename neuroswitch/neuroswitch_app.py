@@ -1,5 +1,5 @@
 """
-NeuroSwitch — Unified BCI Waveform + Gaze Control Interface.
+NeuroSwitch - Unified BCI Waveform + Gaze Control Interface.
 
 Combines:
   - Live ADS1115 EEG waveform & hardware blink events from NeuroSwitchCapture.ino
@@ -45,7 +45,7 @@ from signal_reader import BUFFER_SECONDS, NeuroSwitchSignalReader
 
 LOG_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "neuroswitch_session_log.txt")
 
-# NeuroSwitch Poster Color Palette (BGR for OpenCV) — Dec 03 Mint / Sage / Cream / Maroon
+# NeuroSwitch Poster Color Palette (BGR for OpenCV) - Dec 03 Mint / Sage / Cream / Maroon
 BG_FOREST    = (30, 38, 30)      # deep sage-forest background
 HEADER_BG    = (24, 32, 24)      # darker forest bar
 WAVE_BG      = (22, 28, 22)      # waveform strip background
@@ -87,7 +87,7 @@ HYSTERESIS_PX = 35
 DWELL_DECAY_RATE = 0.55
 TRIALS_PER_TILE = 2
 FEEDBACK_SEC = 0.65
-WIN_NAME = "NeuroSwitch — BCI & Gaze Interface"
+WIN_NAME = "NeuroSwitch - BCI & Gaze Interface"
 
 
 def compute_layout(sw: int, sh: int, cols: int = 2):
@@ -455,7 +455,7 @@ def render_app(
 
 
 def main():
-    parser = argparse.ArgumentParser(description="NeuroSwitch — Unified BCI Waveform + Gaze Interface")
+    parser = argparse.ArgumentParser(description="NeuroSwitch - Unified BCI Waveform + Gaze Interface")
     parser.add_argument("--cam", type=int, default=1, help="USB camera index (default: 1)")
     parser.add_argument("--port", type=str, default=None, help="Arduino serial port (auto-detected if omitted)")
     parser.add_argument("--simulate", action="store_true", help="Run with simulated 250Hz waveform")

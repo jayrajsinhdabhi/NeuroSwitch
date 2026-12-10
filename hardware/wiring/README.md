@@ -1,4 +1,4 @@
-# Development Board Wiring — ADS1299EEGFE-PDK + ESP32-S3
+# Development Board Wiring - ADS1299EEGFE-PDK + ESP32-S3
 
 Pin map for the attempted development-board bring-up using the **TI ADS1299EEGFE-PDK** front-end board (with MMB0 removed) wired directly to an **ESP32-S3-DevKitC-1 N8R8** over SPI (Mode 1, MSB first, `JP18 2-3` default).
 
@@ -8,14 +8,16 @@ Pin map for the attempted development-board bring-up using the **TI ADS1299EEGFE
 
 ```mermaid
 flowchart LR
-    subgraph Electrodes["Scalp Electrodes"]
-        E1["Forehead Red Dot (Active)"]
-        E2["Ear Red Dot (Reference)"]
+    subgraph Electrodes["Scalp Electrodes (3-Electrode Setup)"]
+        E1["Forehead 1 (Active)"]
+        E2["Forehead 2 (Bias / GND)"]
+        E3["Ear (Reference)"]
     end
 
     subgraph ADS["TI ADS1299EEGFE-PDK (MMB0 Removed)"]
-        J6["J6 pin 36 (CH1, neg via SRB1)"]
-        JP25["JP25 pin 6 (REF_ELEC, JP8 1-2)"]
+        J6["J6 pin 36 (CH1P, neg via SRB1)"]
+        JP25_B["JP25 pin 2 (BIAS_ELEC)"]
+        JP25_R["JP25 pin 6 (REF_ELEC, JP8 1-2)"]
         PWR["JP2.2 (5V) / JP24.2 (DVDD 3.3V) / J3.4 (GND)"]
         SPI_A["J3.11 DIN | J3.3 CLK | J3.13 DOUT"]
         CTRL_A["J3.7 CS | J3.15 DRDYB | J3.8 RESETB | J3.1 START"]
@@ -29,7 +31,8 @@ flowchart LR
     end
 
     E1 --> J6
-    E2 --> JP25
+    E2 --> JP25_B
+    E3 --> JP25_R
     PWR_E <--> PWR
     SPI_A <--> SPI_E
     CTRL_A <--> CTRL_E
@@ -44,10 +47,11 @@ flowchart LR
 | `5V` | `JP2 pin 2` | Analog supply |
 | `GND` | `J3.4 GND` | Shared ground |
 
-### 2. Electrodes
+### 2. Electrodes (3 Total)
 | Electrode | ADS1299EEGFE-PDK | Notes |
 |---|---|---|
-| Forehead Red Dot (active) | `J6 pin 36 (CH1)` | Negative via `SRB1` |
+| Forehead 1 Red Dot (active) | `J6 pin 36 (CH1P)` | Negative via `SRB1` |
+| Forehead 2 Red Dot (bias / driven GND) | `JP25 pin 2 (BIAS_ELEC)` | Common-mode 60 Hz rejection |
 | Ear Red Dot (reference) | `JP25 pin 6 (REF_ELEC)` | `JP8` bridged `1-2` |
 
 ### 3. SPI Bus (`J3` → ESP32-S3)

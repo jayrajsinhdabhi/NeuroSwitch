@@ -1,5 +1,5 @@
 """
-Eye / Iris (Retina) Cursor Controller — 9-Point (~20s) Calibration + Affine Eye-Corner Model.
+Eye / Iris (Retina) Cursor Controller - 9-Point (~20s) Calibration + Affine Eye-Corner Model.
 
 Upgrades for accuracy & stability:
   - 5-landmark iris ring averaging (468..472, 473..477) for ~2x less jitter

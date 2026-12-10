@@ -14,10 +14,10 @@ Wearable rear-of-head box for **Arduino Nano + AD8232 + ADS1115 + 2 LEDs**.
 ## Features (v2)
 
 - Outer size ~ **95 × 58 × 32 mm**
-- **2 round LED holes** on the outer face — cut fully through
-- **USB hole** on the left wall (Nano) — cut fully through
-- **Cable keyhole** on the front (−Y) for AD8232 leads — cut fully through
-- **Side strap loops** (left/right) for the elastic headband — not on the LED face
+- **2 round LED holes** on the outer face - cut fully through
+- **USB hole** on the left wall (Nano) - cut fully through
+- **Cable keyhole** on the front (−Y) for AD8232 leads - cut fully through
+- **Side strap loops** (left/right) for the elastic headband - not on the LED face
 - Internal posts for boards
 
 ## Headband (how to wear it)
@@ -47,7 +47,7 @@ Wearable rear-of-head box for **Arduino Nano + AD8232 + ADS1115 + 2 LEDs**.
 - PLA or PETG, 0.2 mm layers, 20–30% infill
 - Print bottom and lid flat on the bed
 - Supports: usually none
-- After print: look **from inside** — you must see daylight through USB, cable, and both LED holes
+- After print: look **from inside** - you must see daylight through USB, cable, and both LED holes
 
 ## Re-export after edits
 
