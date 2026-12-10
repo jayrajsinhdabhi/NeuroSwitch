@@ -4,6 +4,10 @@ NeuroSwitch is a Sheridan College capstone prototype that uses signals from elec
 
 An Arduino Nano reads the AD8232 signal through an ADS1115 at approximately 250 samples per second. The first detected blink lights the green LED on D8. A second detected blink within 900 ms switches the feedback to the red LED on D9.
 
+## Capstone demo
+
+[Watch the NeuroSwitch demo (MP4)](CapDemo.mp4)
+
 ## Source code
 
 | File | What it does |
