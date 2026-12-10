@@ -15,3 +15,6 @@ neuroswitch/face_landmarker.task
 Thumbs.db
 .vscode/
 .cursor/
+
+# Untracked PCB layout PDF (rendered as PNGs in hardware/pcb/images/)
+hardware/pcb/NeuroSwitch_EEG_Rev1_Schematic_Layout.pdf
